@@ -7,6 +7,8 @@ public class PlayerAuthoring : MonoBehaviour
     public float DashSpeed = 20f;
     public float DashDuration = 0.2f;
     public float DashCooldown = 1.5f;
+    public float MaxHealth = 100f;
+    public float StartHealth = 50f;
     class Baker : Baker<PlayerAuthoring>
     {
         public override void Bake(PlayerAuthoring authoring)
@@ -22,6 +24,10 @@ public class PlayerAuthoring : MonoBehaviour
                 DashCooldown = authoring.DashCooldown
             });
             AddComponent(entity, new PlayerDashState());
+            AddComponent(entity, new HealthData
+            { Current = authoring.StartHealth, Max = authoring.MaxHealth});
+            AddComponent(entity, new TagComponent { Tag = EntityTag.Player });
+
         }
     }
 
