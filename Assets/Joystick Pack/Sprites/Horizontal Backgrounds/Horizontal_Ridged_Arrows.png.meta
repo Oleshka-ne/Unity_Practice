@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: b8467ea5fbaf9ba42908de6411bd443d
+AssetOrigin:
+  serializedVersion: 1
+  productId: 107631
+  packageName: Joystick Pack
+  packageVersion: 2.1
+  assetPath: Assets/Joystick Pack/Sprites/Horizontal Backgrounds/Horizontal_Ridged_Arrows.png
+  uploadId: 301683
 TextureImporter:
   internalIDToNameTable:
   - first:
