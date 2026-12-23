@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.unity.ai.navigation": "2.0.17",
     "com.unity.entities": "1.4.8",
     "com.unity.entities.graphics": "1.4.21",
     "com.unity.inputsystem": "1.20.2",
